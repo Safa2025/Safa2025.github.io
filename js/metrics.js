@@ -2,6 +2,7 @@ import { t } from './i18n.js';
 // Simulated live metrics (clearly labelled), alert when CPU > 85 %.
 export function initMetrics() {
   const cv = document.getElementById('metrics'), ctx = cv.getContext('2d'), k = document.getElementById('kpis'), st = document.getElementById('metrics-status');
+  cv.width = cv.clientWidth * (devicePixelRatio > 1 ? 2 : 1); cv.height = 170 * (devicePixelRatio > 1 ? 2 : 1);
   const cpu = [], N = 60; let spike = 0, lat = 40, rps = 120;
   for (let i = 0; i < N; i++) cpu.push(30 + Math.random() * 15);
   document.getElementById('spike').addEventListener('click', () => (spike = 8));
