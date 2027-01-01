@@ -53,7 +53,7 @@ function renderProjects() {
       <ul class="tags">${p.tags.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
       <div class="project-actions">
         <button type="button" class="btn small primary" data-open="${p.id}">${t('projects.details')}</button>
-        <a class="btn small" href="${p.repo}" target="_blank" rel="noopener">${t('projects.code')}</a>
+        ${p.repo ? `<a class="btn small" href="${p.repo}" target="_blank" rel="noopener">${t('projects.code')}</a>` : ''}
         ${p.demo ? `<a class="btn small" href="${p.demo}" target="_blank" rel="noopener">${t('projects.demo')}</a>` : ''}
       </div>
     </li>`).join('') : `<li>${t('projects.none')}</li>`;
@@ -76,7 +76,7 @@ export function openProject(id) {
     <ul>${p.points[L].map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
     <ul class="tags">${p.tags.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
     <p class="project-actions" style="margin-top:16px">
-      <a class="btn small primary" href="${p.repo}" target="_blank" rel="noopener">${t('projects.code')}</a>
+      ${p.repo ? `<a class="btn small primary" href="${p.repo}" target="_blank" rel="noopener">${t('projects.code')}</a>` : ''}
       ${p.demo ? `<a class="btn small" href="${p.demo}" target="_blank" rel="noopener">${t('projects.demo')}</a>` : ''}
     </p>`;
   modal.showModal(); blip(760);
@@ -99,12 +99,12 @@ function renderSkills() {
     const cy = H / 2 + Math.sin((gi / gk.length) * Math.PI * 2 - Math.PI / 2) * 175;
     items.forEach((n, i) => {
       const a = (i / items.length) * Math.PI * 2;
-      pos[n[0]] = [cx + Math.cos(a) * 68, cy + Math.sin(a) * 52, g];
+      pos[n[0]] = [cx + Math.cos(a) * 84, cy + Math.sin(a) * 56, g, Math.sin(a) > 0.01];
     });
   });
   const lines = skills.links.map(([a, b]) => `<line data-a="${esc(a)}" data-b="${esc(b)}" x1="${pos[a][0]}" y1="${pos[a][1]}" x2="${pos[b][0]}" y2="${pos[b][1]}"/>`).join('');
-  const nodes = Object.entries(pos).map(([n, [x, y, g]]) =>
-    `<g class="sk" tabindex="0" role="button" aria-label="${esc(n)}" data-n="${esc(n)}"><circle cx="${x}" cy="${y}" r="9" fill="${colors[g]}"/><text x="${x}" y="${y - 14}" text-anchor="middle">${esc(n)}</text></g>`).join('');
+  const nodes = Object.entries(pos).map(([n, [x, y, g, below]]) =>
+    `<g class="sk" tabindex="0" role="button" aria-label="${esc(n)}" data-n="${esc(n)}"><circle cx="${x}" cy="${y}" r="9" fill="${colors[g]}"/><text x="${x}" y="${below ? y + 24 : y - 14}" text-anchor="middle">${esc(n)}</text></g>`).join('');
   svg.innerHTML = lines + nodes;
   $('#skills-legend').innerHTML = gk.map((g) => `<li><i style="background:${colors[g]}"></i>${esc(skills.groups[g][lang()])}</li>`).join('');
   const focus = (n) => {
