@@ -1,153 +1,221 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Safa Jelassi - Software Engineer | Spring Boot, Angular, DevOps</title>
-<meta name="description" content="Portfolio of Safa Jelassi, software engineering student at ESPRIT: Spring Boot, Angular, DevOps and network monitoring projects.">
-<link rel="preconnect" href="https://api.fontshare.com">
-<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<title>Safa Jelassi - Network, DevOps, Backend & Data Engineer</title>
+<meta name="description" content="Portfolio of Safa Jelassi, software engineering student at ESPRIT (Tunis): network automation, DevOps, backend APIs and machine learning, with a nutrition and customer-experience background.">
+<meta name="author" content="Safa Jelassi">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fc" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://safa2025.github.io/">
+<link rel="alternate" hreflang="en" href="https://safa2025.github.io/?lang=en">
+<link rel="alternate" hreflang="fr" href="https://safa2025.github.io/?lang=fr">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://safa2025.github.io/">
+<meta property="og:title" content="Safa Jelassi - Network, DevOps, Backend & Data Engineer">
+<meta property="og:description" content="Network automation, DevOps, backend and ML projects with measured results. Nutrition degree + 7 years of quality and customer-experience leadership.">
+<meta property="og:image" content="https://safa2025.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<script>
+  // Set theme before first paint to avoid a flash
+  (function () {
+    var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Safa Jelassi","url":"https://safa2025.github.io/",
+ "jobTitle":"Software Engineering Student","alumniOf":"ESPRIT","address":{"@type":"PostalAddress","addressLocality":"Tunis","addressCountry":"TN"},
+ "sameAs":["https://github.com/Safa2025","https://www.linkedin.com/in/safa-jelassi-7b706622b/"],
+ "knowsAbout":["Network automation","Cisco","DevOps","Spring Boot","FastAPI","Machine learning","Nutrition"]}
+</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="nav" id="top">
   <div class="wrap nav-in">
-    <a href="#top" class="brand">Safa Jelassi</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    <a href="#hero" class="brand" aria-label="Safa Jelassi, home"><span class="brand-dot" aria-hidden="true"></span>Safa Jelassi</a>
+    <nav aria-label="Main" class="nav-links">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#demos" data-i18n="nav.demos">Live demos</a>
+      <a href="#journey" data-i18n="nav.journey">Journey</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="lang-btn" type="button" data-i18n-label="lang.toggle"><span id="lang-code">FR</span></button>
+      <button class="icon-btn" id="theme-btn" type="button" data-i18n-label="theme.toggle">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn" id="sound-btn" type="button" aria-pressed="false" data-i18n-label="sound.toggle">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="sound-on" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="sound-off" d="m16 9 6 6M22 9l-6 6"/></svg>
+      </button>
+      <button class="icon-btn" id="term-btn" type="button" data-i18n-label="term.title"><span aria-hidden="true">&gt;_</span></button>
+    </div>
   </div>
 </header>
 
 <main id="main">
-<section class="hero" id="top">
-  <div class="wrap">
-    <p class="eyebrow">Software Engineering Student @ ESPRIT &middot; Tunisia</p>
-    <h1>I build reliable web applications<br><span>and the pipelines that ship them.</span></h1>
-    <p class="lead">Full-stack developer focused on <strong>Spring Boot</strong> and <strong>Angular</strong>, with hands-on experience in <strong>DevOps</strong> (Docker, Jenkins, Kubernetes) and <strong>network monitoring</strong> with Zabbix.</p>
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Software engineering student @ ESPRIT · Tunis</p>
+    <h1 id="hero-title" data-i18n-html="hero.title">I build networks, backends and data products <span>that hold up in production.</span></h1>
+    <p class="lead" data-i18n-html="hero.lead">Engineer in training with an unusual edge: a <strong>nutrition degree</strong>, <strong>7 years leading quality and customer experience</strong> at Teleperformance, and hands-on work in <strong>networks, DevOps, backend and machine learning</strong>.</p>
     <div class="cta">
-      <a class="btn primary" href="#projects">View my projects</a>
-      <a class="btn" href="https://github.com/Safa2025" target="_blank" rel="noopener">GitHub profile</a>
-      <a class="btn" href="mailto:safa.jelassi@esprit.tn">Contact me</a>
+      <a class="btn primary" href="#projects" data-i18n="hero.cta.projects">See my projects</a>
+      <a class="btn" href="assets/Safa_Jelassi_CV.pdf" download id="cv-link" data-i18n="hero.cta.cv">Download CV</a>
+      <button class="btn ghost" type="button" id="term-open" data-i18n="hero.cta.terminal">Open terminal</button>
     </div>
-    <ul class="facts">
-      <li><strong>10+</strong><span>projects on GitHub</span></li>
-      <li><strong>Java &amp; TS</strong><span>main languages</span></li>
-      <li><strong>CI/CD</strong><span>in every project</span></li>
+    <ul class="stats">
+      <li><strong data-count="12">12</strong><span data-i18n="stat.projects">projects on GitHub</span></li>
+      <li><strong data-count="98">98</strong><span data-i18n="stat.tests">automated tests in the 6 latest</span></li>
+      <li><strong data-count="7">7</strong><span data-i18n="stat.years">years of team & quality leadership</span></li>
+    </ul>
+    <p class="hint" data-i18n-html="hero.hint">Move your mouse: the network reacts. Press <kbd>`</kbd> for the terminal.</p>
+  </div>
+</section>
+
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="wrap about">
+    <div class="reveal">
+      <h2 id="about-title" data-i18n="about.title">Tech + business + people</h2>
+      <p data-i18n="about.p1"></p>
+      <p data-i18n="about.p2"></p>
+      <p class="links-row">
+        <a href="https://www.linkedin.com/in/safa-jelassi-7b706622b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Safa2025" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:safa.jelassi@esprit.tn">safa.jelassi@esprit.tn</a>
+      </p>
+    </div>
+    <ul class="about-cards">
+      <li class="card reveal"><span class="card-ico" aria-hidden="true">⌁</span><h3 data-i18n="about.card1.t"></h3><p data-i18n="about.card1.d"></p></li>
+      <li class="card reveal"><span class="card-ico" aria-hidden="true">⚙</span><h3 data-i18n="about.card2.t"></h3><p data-i18n="about.card2.d"></p></li>
+      <li class="card reveal"><span class="card-ico" aria-hidden="true">◔</span><h3 data-i18n="about.card3.t"></h3><p data-i18n="about.card3.d"></p></li>
+      <li class="card reveal"><span class="card-ico" aria-hidden="true">☺</span><h3 data-i18n="about.card4.t"></h3><p data-i18n="about.card4.d"></p></li>
     </ul>
   </div>
 </section>
 
-<section id="about" class="section">
-  <div class="wrap grid-2">
-    <h2>About me</h2>
-    <div>
-      <p>I am a software engineering student at ESPRIT (Tunisia) who enjoys turning ideas into clean, tested and deployable software. I like working across the whole delivery chain: designing REST APIs and microservices, building Angular interfaces, then automating build, quality checks and deployment.</p>
-      <p>During my internship at <strong>STB Bank</strong> I worked on network supervision with Zabbix, which gave me a strong interest in infrastructure, monitoring and reliability. I also explore XR prototyping with Unity, machine learning and user-centred design.</p>
-    </div>
+<section class="section alt" id="projects" aria-labelledby="projects-title">
+  <div class="wrap">
+    <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+    <p class="section-lead" data-i18n="projects.lead"></p>
+    <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+    <ul class="projects" id="project-list" aria-live="polite"></ul>
   </div>
 </section>
 
-<section id="skills" class="section alt">
+<section class="section" id="demos" aria-labelledby="demos-title">
   <div class="wrap">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div class="card"><h3>Backend</h3><p>Java 17, Spring Boot, Spring Data JPA, Hibernate, JPQL, REST APIs, AOP, microservices (Eureka, OpenFeign, RabbitMQ), PHP / Symfony</p></div>
-      <div class="card"><h3>Frontend</h3><p>Angular (signals, standalone components, reactive forms, routing), TypeScript, JavaScript, HTML5, CSS3</p></div>
-      <div class="card"><h3>DevOps &amp; Cloud</h3><p>Git, Docker, Docker Compose, Jenkins, GitHub Actions, SonarQube, JaCoCo, Vagrant, Kubernetes</p></div>
-      <div class="card"><h3>Monitoring &amp; Networks</h3><p>Zabbix, SNMP, Grafana, Linux, network supervision</p></div>
-      <div class="card"><h3>Data &amp; AI</h3><p>Python, Jupyter, reinforcement learning (Q-Learning), SQL, MySQL, PostgreSQL, H2</p></div>
-      <div class="card"><h3>Design &amp; Methods</h3><p>Figma, UX / Design Thinking, Unity XR, Agile / Scrum, project management (PMBOK)</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="projects" class="section">
-  <div class="wrap">
-    <h2>Featured projects</h2>
-    <div class="projects">
-      <article class="card project">
-        <p class="tag">Full-stack</p>
-        <h3>TaskFlow API</h3>
-        <p>RESTful task management API with CRUD, pagination, JPQL search, validation with Problem Details, H2 and MySQL profiles, integration tests and JaCoCo coverage.</p>
-        <ul class="stack"><li>Spring Boot</li><li>JPA</li><li>Docker</li><li>GitHub Actions</li></ul>
-        <div class="links"><a href="https://github.com/Safa2025/taskflow-api" target="_blank" rel="noopener">Source code</a></div>
+    <h2 id="demos-title" data-i18n="demos.title">Live demos</h2>
+    <p class="section-lead" data-i18n="demos.lead"></p>
+    <div class="demos">
+      <article class="card demo reveal">
+        <div class="demo-head">
+          <h3 data-i18n="demos.topo.t">Network topology</h3>
+          <button class="btn small" type="button" id="topo-reset" data-i18n="demos.topo.reset">Reset links</button>
+        </div>
+        <p data-i18n="demos.topo.d"></p>
+        <svg id="topo" viewBox="0 0 520 300" role="application" aria-label="Interactive network topology"></svg>
+        <p class="demo-status" id="topo-status" aria-live="polite"></p>
       </article>
-      <article class="card project">
-        <p class="tag">Frontend</p>
-        <h3>TaskFlow Web</h3>
-        <p>Kanban dashboard for TaskFlow API with statistics, reactive forms, live search and a demo mode that works without the backend. Deployed automatically to GitHub Pages.</p>
-        <ul class="stack"><li>Angular 22</li><li>Signals</li><li>TypeScript</li></ul>
-        <div class="links"><a href="https://safa2025.github.io/taskflow-web/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Safa2025/taskflow-web" target="_blank" rel="noopener">Source code</a></div>
-      </article>
-      <article class="card project">
-        <p class="tag">Monitoring</p>
-        <h3>Zabbix Monitoring Stack</h3>
-        <p>Infrastructure and network monitoring stack: Zabbix 7.0 LTS, PostgreSQL, Agent 2 and Grafana with a provisioned data source, plus an SNMP guide for switches and routers.</p>
-        <ul class="stack"><li>Zabbix</li><li>Grafana</li><li>Docker Compose</li></ul>
-        <div class="links"><a href="https://github.com/Safa2025/zabbix-monitoring-stack" target="_blank" rel="noopener">Source code</a></div>
-      </article>
-      <article class="card project">
-        <p class="tag">DevOps</p>
-        <h3>Project Management App - CI/CD</h3>
-        <p>Project management application delivered through a complete pipeline: build, tests, code quality and Docker images published to Docker Hub.</p>
-        <ul class="stack"><li>Spring Boot</li><li>Jenkins</li><li>Docker</li></ul>
-        <div class="links"><a href="https://github.com/Safa2025/DevOps-AppGestionDesProjets" target="_blank" rel="noopener">Source code</a></div>
-      </article>
-      <article class="card project">
-        <p class="tag">DevOps</p>
-        <h3>Timesheet - DevOps Lab</h3>
-        <p>Spring Boot application used to build an automated pipeline on a Vagrant VM with Jenkins and SonarQube quality analysis.</p>
-        <ul class="stack"><li>Java</li><li>Jenkins</li><li>SonarQube</li><li>Vagrant</li></ul>
-        <div class="links"><a href="https://github.com/Safa2025/timesheet" target="_blank" rel="noopener">Source code</a></div>
-      </article>
-      <article class="card project">
-        <p class="tag">Backend</p>
-        <h3>AutoLoc - Car Rental</h3>
-        <p>Car rental case study covering entity relationships, JPQL queries, AOP logging, DTOs and test coverage with JaCoCo.</p>
-        <ul class="stack"><li>Spring Boot</li><li>JPA</li><li>AOP</li></ul>
-        <div class="links"><a href="https://github.com/Safa2025/autoloc" target="_blank" rel="noopener">Source code</a></div>
-      </article>
-      <article class="card project">
-        <p class="tag">Machine Learning</p>
-        <h3>MountainCar Q-Learning</h3>
-        <p>Reinforcement learning agent that learns to solve the MountainCar environment with tabular Q-Learning, with training curves and analysis.</p>
-        <ul class="stack"><li>Python</li><li>Gymnasium</li><li>Jupyter</li></ul>
-        <div class="links"><a href="https://github.com/Safa2025/MachineLearing-Mountaincar-Qlearning" target="_blank" rel="noopener">Source code</a></div>
-      </article>
-      <article class="card project">
-        <p class="tag">XR / Unity</p>
-        <h3>XR Classroom (in progress)</h3>
-        <p>Virtual reality classroom prototype built with Unity XR: interactive objects, sockets, UI panels and user-centred design iterations.</p>
-        <ul class="stack"><li>Unity</li><li>C#</li><li>XR Toolkit</li></ul>
+      <article class="card demo reveal">
+        <div class="demo-head">
+          <h3 data-i18n="demos.metrics.t">Metrics dashboard</h3>
+          <button class="btn small" type="button" id="spike" data-i18n="demos.metrics.spike">Simulate a load spike</button>
+        </div>
+        <p data-i18n="demos.metrics.d"></p>
+        <div class="kpis" id="kpis"></div>
+        <canvas id="metrics" width="480" height="170" aria-label="Live CPU chart"></canvas>
+        <p class="demo-status" id="metrics-status" aria-live="polite"></p>
       </article>
     </div>
   </div>
 </section>
 
-<section id="experience" class="section alt">
+<section class="section alt" id="journey" aria-labelledby="journey-title">
   <div class="wrap">
-    <h2>Experience &amp; education</h2>
-    <ol class="timeline">
-      <li><span class="when">Jul - Aug 2026</span><div><h3>Network Monitoring Intern - STB Bank</h3><p>Network supervision with Zabbix: host and template configuration, monitoring of network equipment, triggers and alerting, documentation in an internship report.</p></div></li>
-      <li><span class="when">Ongoing</span><div><h3>Software Engineering Degree - ESPRIT</h3><p>Software architecture, Java / Spring Boot, Angular, DevOps, machine learning, project management and UX design. Team projects delivered with Git and Agile methods.</p></div></li>
+    <h2 id="journey-title" data-i18n="journey.title">Journey</h2>
+    <p class="section-lead" data-i18n="journey.lead"></p>
+    <ol class="timeline" id="timeline">
+      <li class="reveal" data-kind="health"><span class="when" data-i18n="j.1.when"></span><div><h3 data-i18n="j.1.t"></h3><p class="org" data-i18n="j.1.o"></p><p data-i18n="j.1.d"></p></div></li>
+      <li class="reveal" data-kind="people"><span class="when" data-i18n="j.2.when"></span><div><h3 data-i18n="j.2.t"></h3><p class="org" data-i18n="j.2.o"></p><p data-i18n="j.2.d"></p></div></li>
+      <li class="reveal" data-kind="tech"><span class="when" data-i18n="j.3.when"></span><div><h3 data-i18n="j.3.t"></h3><p class="org" data-i18n="j.3.o"></p><p data-i18n="j.3.d"></p></div></li>
+      <li class="reveal" data-kind="tech"><span class="when" data-i18n="j.4.when"></span><div><h3 data-i18n="j.4.t"></h3><p class="org" data-i18n="j.4.o"></p><p data-i18n="j.4.d"></p></div></li>
+      <li class="reveal" data-kind="cert"><span class="when" data-i18n="j.5.when"></span><div><h3 data-i18n="j.5.t"></h3><p class="org" data-i18n="j.5.o"></p><p data-i18n="j.5.d"></p></div></li>
     </ol>
   </div>
 </section>
 
-<section id="contact" class="section contact">
+<section class="section" id="skills" aria-labelledby="skills-title">
   <div class="wrap">
-    <h2>Let's work together</h2>
-    <p class="lead">I am open to internships and junior opportunities in backend, full-stack or DevOps engineering.</p>
-    <div class="cta">
-      <a class="btn primary" href="mailto:safa.jelassi@esprit.tn">safa.jelassi@esprit.tn</a>
-      <a class="btn" href="https://github.com/Safa2025" target="_blank" rel="noopener">github.com/Safa2025</a>
+    <h2 id="skills-title" data-i18n="skills.title">Skills graph</h2>
+    <p class="section-lead" data-i18n="skills.lead"></p>
+    <div class="skills-wrap card">
+      <svg id="skills-graph" viewBox="0 0 900 520" aria-label="Skills graph"></svg>
+      <ul class="legend" id="skills-legend"></ul>
     </div>
+  </div>
+</section>
+
+<section class="section alt" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact">
+    <div>
+      <h2 id="contact-title" data-i18n="contact.title">Let’s work together</h2>
+      <p class="section-lead" data-i18n="contact.lead"></p>
+      <ul class="contact-links">
+        <li><a href="mailto:safa.jelassi@esprit.tn">safa.jelassi@esprit.tn</a></li>
+        <li><a href="https://www.linkedin.com/in/safa-jelassi-7b706622b/" target="_blank" rel="noopener">linkedin.com/in/safa-jelassi</a></li>
+        <li><a href="https://github.com/Safa2025" target="_blank" rel="noopener">github.com/Safa2025</a></li>
+        <li><a href="assets/Safa_Jelassi_CV.pdf" download data-i18n="hero.cta.cv">Download CV</a></li>
+      </ul>
+    </div>
+    <form class="card form" id="contact-form" novalidate>
+      <label><span data-i18n="contact.name">Name</span><input name="name" autocomplete="name" required maxlength="80"></label>
+      <label><span data-i18n="contact.email">E-mail</span><input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+      <label><span data-i18n="contact.message">Message</span><textarea name="message" rows="5" required maxlength="3000"></textarea></label>
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn primary" type="submit" data-i18n="contact.send">Send message</button>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
   </div>
 </section>
 </main>
 
-<footer class="wrap foot">&copy; 2026 Safa Jelassi</footer>
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p>© 2027 Safa Jelassi</p>
+    <p data-i18n="footer.built">Built by hand with HTML, CSS and vanilla JavaScript. No tracking cookies.</p>
+  </div>
+</footer>
+
+<dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+  <div class="modal-body" id="modal-body"></div>
+</dialog>
+
+<dialog class="terminal" id="terminal" aria-labelledby="term-title">
+  <div class="term-bar">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span id="term-title">safa@portfolio: ~</span>
+    <button class="icon-btn" type="button" id="term-close" data-i18n-label="term.close">✕</button>
+  </div>
+  <div class="term-out" id="term-out" aria-live="polite"></div>
+  <form class="term-in" id="term-form" autocomplete="off">
+    <label for="term-input" class="prompt">safa@portfolio:~$</label>
+    <input id="term-input" spellcheck="false" autocapitalize="off">
+  </form>
+</dialog>
+
+<script type="module" src="js/main.js"></script>
 </body>
 </html>
