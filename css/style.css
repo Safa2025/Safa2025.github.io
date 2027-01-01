@@ -96,3 +96,22 @@ h1 span{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-backgroun
 @media (max-width:900px){.nav-links{display:none}.nav-tools{margin-left:auto}.about,.demos,.contact{grid-template-columns:1fr}}
 @media (max-width:560px){.about-cards{grid-template-columns:1fr}.timeline::before{left:6px}.timeline li{grid-template-columns:1fr;gap:4px;padding-left:30px}.timeline li::after{left:0}.when{text-align:left}.kpis{grid-template-columns:1fr 1fr 1fr}.section{padding:64px 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* ---- v2.1 design polish ---- */
+[data-theme=dark]{--bg:#070b18;--bg2:#0c1226;--card:rgba(21,29,58,.72);--line:#243063;--glow:rgba(141,155,255,.35)}
+[data-theme=light]{--bg:#f5f7ff;--bg2:#eaeefc;--card:#ffffff;--line:#d5dbf3;--glow:rgba(64,80,216,.22)}
+body{background-image:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--mut) 14%,transparent) 1px,transparent 0);background-size:28px 28px}
+.section.alt{background:linear-gradient(180deg,var(--bg2),color-mix(in srgb,var(--bg2) 60%,var(--bg)))}
+.card{box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 10px 30px -18px var(--glow);backdrop-filter:blur(6px)}
+[data-theme=light] .card{box-shadow:0 1px 2px rgba(20,26,51,.06),0 12px 32px -20px var(--glow)}
+.project{position:relative;overflow:hidden}
+.project::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--ac),var(--ac2));opacity:.0;transition:opacity .25s}
+.project:hover::before,.project:focus-within::before{opacity:1}
+.hero{background:radial-gradient(ellipse at 72% 35%,color-mix(in srgb,var(--ac) 22%,transparent),transparent 55%),radial-gradient(ellipse at 15% 85%,color-mix(in srgb,var(--ac2) 14%,transparent),transparent 50%)}
+.btn.primary{background:linear-gradient(135deg,var(--ac),color-mix(in srgb,var(--ac) 60%,var(--ac2)));border:0;box-shadow:0 8px 24px -10px var(--ac)}
+.eyebrow{display:inline-block;padding:4px 12px;border:1px solid color-mix(in srgb,var(--ac2) 40%,transparent);border-radius:999px;background:color-mix(in srgb,var(--ac2) 8%,transparent)}
+.stats li{padding-left:14px;border-left:2px solid var(--ac)}
+.about-cards .card:hover{border-color:var(--ac2);transform:translateY(-3px)}.about-cards .card{transition:transform .2s,border-color .2s}
+.nav{box-shadow:0 6px 20px -16px var(--glow)}
+.timeline li > div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.timeline li::after{top:20px}
