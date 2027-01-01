@@ -71,7 +71,7 @@ export function openProject(id) {
     <p class="metric">${esc(p.metric[L])}</p>
     <h2 id="modal-title">${esc(p.name)}</h2>
     <p>${esc(p[L])}</p>
-    ${p.image ? `<img src="${p.image}" alt="${esc(p.name)} screenshot" loading="lazy" width="1280" height="800">` : ''}
+    ${p.image ? `<img src="${p.image}" alt="${esc(p.name)} screenshot" loading="lazy" onerror="this.remove()" width="1280" height="800">` : ''}
     <h3>${t('projects.results')}</h3>
     <ul>${p.points[L].map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
     <ul class="tags">${p.tags.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
