@@ -34,7 +34,7 @@ $('#theme-btn').addEventListener('click', toggleTheme);
 
 // ---------- language ----------
 export function toggleLang() { setLang(lang() === 'en' ? 'fr' : 'en'); }
-function setLang(code) { applyLang(code); $('#lang-code').textContent = code === 'en' ? 'FR' : 'EN'; }
+function setLang(code) { applyLang(code); document.querySelectorAll('a[href*="Safa_Jelassi_CV"]').forEach((a) => (a.href = code === 'fr' ? 'assets/Safa_Jelassi_CV_FR.pdf' : 'assets/Safa_Jelassi_CV.pdf')); $('#lang-code').textContent = code === 'en' ? 'FR' : 'EN'; }
 $('#lang-btn').addEventListener('click', () => { toggleLang(); blip(600); });
 
 // ---------- projects ----------
