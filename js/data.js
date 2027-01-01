@@ -26,7 +26,7 @@ export const projects = [
       en: ['HistGradientBoosting: 92.5 % accuracy, macro F1 0.907 (baseline 0.088)', '98.3 % of predictions exact or within one grade', '4 models compared with 5-fold cross-validation'],
       fr: ['HistGradientBoosting : 92,5 % d’exactitude, F1 macro 0,907 (baseline 0,088)', '98,3 % des prédictions exactes ou à une note près', '4 modèles comparés en validation croisée à 5 plis'],
     },
-    repo: GH + '/ml-pipeline-end-to-end', image: 'assets/projects/ml-pipeline-end-to-end.png',
+    repo: GH + '/ml-pipeline-end-to-end',
   },
   {
     id: 'rag-domain-assistant', year: 2027, featured: true, cat: ['data', 'network', 'python'],
@@ -39,7 +39,7 @@ export const projects = [
       en: ['Hit@3 0.921 and MRR 0.862 on 38 labelled questions', 'Section-aware chunking beats fixed windows with every retriever', 'Works without an API key (extractive mode) or with Gemini'],
       fr: ['Hit@3 0,921 et MRR 0,862 sur 38 questions annotées', 'Le découpage par sections bat les fenêtres fixes avec tous les retrievers', 'Fonctionne sans clé d’API (mode extractif) ou avec Gemini'],
     },
-    repo: GH + '/rag-domain-assistant', image: 'assets/projects/rag-domain-assistant.png',
+    repo: GH + '/rag-domain-assistant',
   },
   {
     id: 'pharma-shop-api', year: 2027, featured: true, cat: ['backend', 'python'],
@@ -52,7 +52,7 @@ export const projects = [
       en: ['50 concurrent checkouts on 10 units: 10 accepted, 40 refused, stock 0', 'Found and fixed a stale-read overselling bug with a load test', '20 tests, 92 % coverage, idempotent Stripe webhooks'],
       fr: ['50 commandes simultanées sur 10 unités : 10 acceptées, 40 refusées, stock 0', 'Bug de survente détecté par un test de charge, puis corrigé', '20 tests, couverture 92 %, webhooks Stripe idempotents'],
     },
-    repo: GH + '/pharma-shop-api', image: 'assets/projects/pharma-shop-api.png',
+    repo: GH + '/pharma-shop-api',
   },
   {
     id: 'auth-from-scratch', year: 2027, featured: true, cat: ['backend', 'security', 'python'],
@@ -65,7 +65,7 @@ export const projects = [
       en: ['19 tests incl. 13 attack scenarios (forged JWT, alg none, token replay...)', 'Constant-time login: no user enumeration', '92 % coverage, bandit security rules: 0 issues'],
       fr: ['19 tests dont 13 scénarios d’attaque (JWT forgé, alg none, rejeu de token...)', 'Connexion à temps constant : pas d’énumération des comptes', 'Couverture 92 %, règles de sécurité bandit : 0 alerte'],
     },
-    repo: GH + '/auth-from-scratch', image: 'assets/projects/auth-from-scratch.png',
+    repo: GH + '/auth-from-scratch',
   },
   {
     id: 'live-whiteboard', year: 2027, featured: true, cat: ['web', 'realtime'],
@@ -114,8 +114,8 @@ export const projects = [
     en: 'Project management application delivered through a complete pipeline: build, tests, quality analysis, Docker images on Docker Hub and Kubernetes manifests.',
     fr: 'Application de gestion de projets livrée par un pipeline complet : build, tests, analyse qualité, images Docker sur Docker Hub et manifestes Kubernetes.',
     points: {
-      en: ['Jenkins and SonarQube pipelines', 'Docker images published to Docker Hub', 'Kubernetes deployment and monitoring'],
-      fr: ['Pipelines Jenkins et SonarQube', 'Images Docker publiées sur Docker Hub', 'Déploiement Kubernetes et supervision'],
+      en: ['Jenkins and SonarQube pipelines', 'Docker images published to Docker Hub', 'Kubernetes manifests and Prometheus monitoring'],
+      fr: ['Pipelines Jenkins et SonarQube', 'Images Docker publiées sur Docker Hub', 'Manifestes Kubernetes et supervision Prometheus'],
     },
     repo: GH + '/DevOps-AppGestionDesProjets',
   },
@@ -184,7 +184,7 @@ export const skills = {
     ['Docker', 'devops'], ['Kubernetes', 'devops'], ['Jenkins', 'devops'], ['GitHub Actions', 'devops'], ['Azure', 'devops'], ['SonarQube', 'devops'],
     ['Java', 'backend'], ['Spring Boot', 'backend'], ['Python', 'backend'], ['FastAPI', 'backend'], ['SQL / PL-SQL', 'backend'], ['PostgreSQL', 'backend'],
     ['scikit-learn', 'data'], ['MLflow', 'data'], ['RAG', 'data'], ['Pandas', 'data'],
-    ['Angular', 'web'], ['TypeScript', 'web'], ['WebSocket', 'web'], ['Figma', 'web'],
+    ['Angular', 'web'], ['TypeScript', 'web'], ['Node.js', 'web'], ['WebSocket', 'web'], ['Figma', 'web'],
     ['Nutrition', 'human'], ['Quality analysis', 'human'], ['Team leadership', 'human'], ['Customer experience', 'human'],
   ],
   links: [
@@ -192,7 +192,7 @@ export const skills = {
     ['OSPF', 'Python'], ['Python', 'Docker'], ['Docker', 'Kubernetes'], ['Jenkins', 'SonarQube'], ['Jenkins', 'Docker'], ['GitHub Actions', 'Docker'],
     ['Java', 'Spring Boot'], ['Spring Boot', 'Jenkins'], ['Spring Boot', 'Angular'], ['Angular', 'TypeScript'], ['Python', 'FastAPI'],
     ['FastAPI', 'PostgreSQL'], ['SQL / PL-SQL', 'PostgreSQL'], ['Python', 'scikit-learn'], ['scikit-learn', 'MLflow'], ['Pandas', 'scikit-learn'],
-    ['FastAPI', 'RAG'], ['RAG', 'Python'], ['WebSocket', 'TypeScript'], ['Figma', 'Angular'], ['Kubernetes', 'Azure'], ['Zabbix', 'Docker'],
+    ['FastAPI', 'RAG'], ['RAG', 'Python'], ['WebSocket', 'Node.js'], ['Figma', 'Angular'], ['Kubernetes', 'Azure'], ['Zabbix', 'Docker'],
     ['Nutrition', 'scikit-learn'], ['Nutrition', 'FastAPI'], ['Quality analysis', 'SonarQube'], ['Quality analysis', 'Team leadership'],
     ['Team leadership', 'Customer experience'], ['Customer experience', 'Figma'], ['Quality analysis', 'Pandas'],
   ],

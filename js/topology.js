@@ -22,7 +22,7 @@ export function initTopology() {
     for (const l of L0) {
       const [a, b] = [pos[l[0]], pos[l[1]]], k = key(l);
       const cls = down.has(k) ? 'down' : onPath.has([l[0], l[1]].sort().join()) ? 'path' : '';
-      svg.insertAdjacentHTML('beforeend', `<line class="link ${cls}" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/><text x="${(a[0] + b[0]) / 2}" y="${(a[1] + b[1]) / 2 - 6}" style="font-size:10px;opacity:.7">${l[2]}</text><line class="hit" data-k="${k}" tabindex="0" role="button" aria-label="Link ${l[0]} - ${l[1]}" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/>`);
+      svg.insertAdjacentHTML('beforeend', `<line class="link ${cls}" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/><text x="${(a[0] + b[0]) / 2}" y="${(a[1] + b[1]) / 2 - 6}" style="font-size:12px;opacity:.75">${l[2]}</text><line class="hit" data-k="${k}" tabindex="0" role="button" aria-label="Link ${l[0]} - ${l[1]}" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/>`);
     }
     for (const [n, [x, y, host]] of Object.entries(pos))
       svg.insertAdjacentHTML('beforeend', `<g class="node ${host ? 'host' : ''}" data-n="${n}"><circle cx="${x}" cy="${y}" r="${host ? 18 : 22}"/><text x="${x}" y="${y + 4}">${n}</text></g>`);
