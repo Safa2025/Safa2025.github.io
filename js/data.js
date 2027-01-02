@@ -130,7 +130,7 @@ export const projects = [
       en: ['Gymnasium 1.4 environment', 'Experiments and analysis in notebooks', 'Automated tests'],
       fr: ['Environnement Gymnasium 1.4', 'Expériences et analyse dans des notebooks', 'Tests automatisés'],
     },
-    repo: GH + '/MachineLearing-Mountaincar-Qlearning',
+    repo: GH + '/mountaincar-q-learning',
   },
   {
     id: 'autoloc', year: 2026, cat: ['backend'],
